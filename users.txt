@@ -1,0 +1,5 @@
+Plaintext
+user
+msfadmin
+admin
+root
